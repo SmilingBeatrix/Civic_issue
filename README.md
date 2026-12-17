@@ -10,9 +10,6 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-4.21-000000?style=flat-square&logo=express&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)
-# 🏙️ CivicIssue — Report Local Problems. Build Better Cities.
-
-A full-stack web platform connecting citizens, field workers, department officers, and municipal admins to report, track, and resolve civic issues in real time.
 
 > *"Every report, status update, image upload, and resolution is persisted in the database—no mock data, no fake state."*
 
@@ -36,7 +33,8 @@ This project demonstrates:
 | Resource | Link |
 | :--- | :--- |
 | **Frontend + Backend** | [https://civic-issue-e82d.onrender.com/](https://civic-issue-e82d.onrender.com/) |
-| **Repository** | `https://github.com/<your-username>/<your-repo-name>` |
+| **GitHub Profile** | [https://github.com/SmilingBeatrix](https://github.com/SmilingBeatrix) |
+| **Repository** | [https://github.com/SmilingBeatrix/civic-issue](https://github.com/SmilingBeatrix/civic-issue) |
 
 ### Demo Credentials *(Update with your seeded accounts)*
 
@@ -96,17 +94,15 @@ This project demonstrates:
 
 ## 🛠️ Tech Stack
 
-*(Adjust to match your exact repository)*
-
 ### Backend
 - Node.js & Express.js
-- MongoDB & Mongoose (or PostgreSQL / SQL database)
-- JWT Authentication (with secure cookies / role middleware)
+- MongoDB & Mongoose
+- JWT Authentication (with bcrypt password hashing & role middleware)
 - Multer & Cloudinary (for image uploads)
 - Security & Validation (CORS, Helmet, rate limiting, Zod/Joi)
 
 ### Frontend
-- React.js + Vite (or HTML/CSS/JS)
+- React.js + TypeScript + Vite
 - State Management (Redux Toolkit / Context API)
 - React Router with protected role guards
 - Charts / Analytics (Recharts / Chart.js)
